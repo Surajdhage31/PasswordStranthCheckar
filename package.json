@@ -1,0 +1,11 @@
+{
+  "name": "password-strength-checker",
+  "version": "1.0.0",
+  "description": "A password strength checker web app",
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2"
+  }
+}
